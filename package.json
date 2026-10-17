@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Production-ready, SEO-first landing page for Godrej Neopolis, Neopolis West Hyderabad",
   "scripts": {
-    "dev": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "build": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "npx tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
     "serve": "npx serve ."
   },
   "devDependencies": {
